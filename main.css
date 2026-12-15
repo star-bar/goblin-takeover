@@ -1,0 +1,97 @@
+/*header */
+
+
+/* Footer */
+footer {
+    background-color: #556b59;
+}
+
+/*main*/
+body {
+    background-color: #718c76;
+    height: 350px;
+    width: 100%;
+}
+
+h1 {
+    font-size: xx-large;
+    color: black;
+    font-style:initial;
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+    font-size: medium;
+    color: rgb(42, 36, 36);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+}
+
+.carousel-caption h5 {
+  font-size: x-small;
+  color: azure;
+  font-weight:300;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*shop*/
+.weapon-img {
+    width: 100%;
+    height: 180%;
+    object-fit: cover;
+    object-position: center;
+}
+h5 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: xx-large;
+    padding: 1rem;
+    color: black;
+}
+.card {
+    background-color:black
+}
+p {
+    color: tan;
+    font-size: medium;
+}
+@media (max-width: 576px) {
+    .weapon-img {
+        height: 170px;
+    }
+}
+
+/*about us*/
+h3 {
+    font-weight: 500;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+h4 {
+    font-family: Arial, sans-serif;
+    font-size: large;
+    font-weight: 300;
+    color: black;
+}
+
+/*contact us*/
+.form {
+    color: rgb(52, 40, 30);
+    width: auto;
+}
+label {
+    display: block;
+    margin-bottom: 4px;
+
+}
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
